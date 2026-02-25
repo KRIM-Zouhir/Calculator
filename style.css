@@ -1,0 +1,65 @@
+body{
+    background-color: beige;
+    margin: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Calculator{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: hsl(0, 0%, 10%);
+    border-radius: 25px;
+    max-width: 500px;
+    overflow: hidden;
+
+}
+
+#display{
+    width: 500px;
+    padding: 20px;
+    color: beige;
+    font-size: 5rem;
+    background-color: hsl(0, 0%, 20%);
+    border: none;
+}
+
+.Buttons{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 24px;
+
+}
+
+Button{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style:oblique;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: none;
+    background-color: hsl(0, 0%, 25%);
+    color: beige;
+    font-size: 3rem;
+    cursor: pointer;
+}
+Button:hover{
+    background-color: rgb(124, 124, 124);
+}
+
+Button:active{
+    background-color: rgb(188, 188, 187);
+}
+.DiffBtn{
+    background-color: rgb(224, 146, 0);
+    
+}
+
+.DiffBtn:hover{
+    background-color: rgb(255, 185, 55);
+}
+
+.DiffBtn:active{
+    background-color: rgb(255, 212, 151);
+}
