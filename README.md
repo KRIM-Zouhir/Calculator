@@ -1,4 +1,5 @@
-# Calculator
+git config --global user.name "KRIM-Zouhir"
+git config --global user.email "your-email@example.com"# Calculator
 
 A simple and responsive web-based calculator application built with HTML, CSS, and JavaScript.
 
